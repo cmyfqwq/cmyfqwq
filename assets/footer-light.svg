@@ -1,26 +1,37 @@
-<svg width="860" height="84" viewBox="0 0 860 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="880" height="104" viewBox="0 0 880 104" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fbg" x1="0" y1="0" x2="860" y2="84" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#E7F7FE"/>
-      <stop offset="50%" stop-color="#FAF7FC"/>
-      <stop offset="100%" stop-color="#FDEAF0"/>
+    <linearGradient id="fbg" x1="0" y1="0" x2="880" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E3F6FF"/>
+      <stop offset="50%" stop-color="#FFF8FB"/>
+      <stop offset="100%" stop-color="#FFE6EE"/>
     </linearGradient>
-    <linearGradient id="fwave" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0.28"/>
-      <stop offset="50%" stop-color="#C8B6FF" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#F5A9B8" stop-opacity="0.30"/>
+    <linearGradient id="fw1" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F5A9B8" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="fw2" x1="880" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5A9B8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#5BCEFA" stop-opacity="0.28"/>
     </linearGradient>
     <clipPath id="fclip">
-      <rect width="860" height="84" rx="16"/>
+      <rect width="880" height="104" rx="18"/>
     </clipPath>
     <style>
-      .sig { font: 500 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #4A5568; letter-spacing: 0.4px; }
+      .sig1 { font: 700 13.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #2E3748; letter-spacing: 0.4px; }
+      .sig2 { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; fill: #5A667E; }
     </style>
   </defs>
   <g clip-path="url(#fclip)">
-    <rect width="860" height="84" fill="url(#fbg)"/>
-    <path d="M0 24 C190 52, 340 4, 530 28 C680 46, 780 18, 860 30 L860 84 L0 84 Z" fill="url(#fwave)"/>
-    <text x="430" y="50" text-anchor="middle" class="sig">✦  Break it, read the bytes, rebuild it cleaner  ·  @cmyfqwq  ✦</text>
+    <rect width="880" height="104" fill="url(#fbg)"/>
+    <path d="M0 32 C190 62, 350 8, 550 38 C700 60, 790 24, 880 38 L880 104 L0 104 Z" fill="url(#fw1)"/>
+    <path d="M0 54 C220 26, 420 76, 640 48 C760 32, 830 56, 880 48 L880 104 L0 104 Z" fill="url(#fw2)"/>
+    <text x="440" y="47" text-anchor="middle" class="sig1">🏳️‍⚧️  Trans Pride  ·  C₁₈H₂₄O₂  ·  @cmyfqwq  🏳️‍⚧️</text>
+    <text x="440" y="70" text-anchor="middle" class="sig2">Break it, read the bytes, rebuild it cleaner ✦ 愿每一行代码都温柔而锋利</text>
+    <!-- Bottom 3-stripe accent -->
+    <rect x="0" y="95" width="880" height="3" fill="#5BCEFA"/>
+    <rect x="0" y="98" width="880" height="3" fill="#F5A9B8"/>
+    <rect x="0" y="101" width="880" height="3" fill="#FFFFFF"/>
   </g>
-  <rect x="0.5" y="0.5" width="859" height="83" rx="15.5" stroke="#D9E2EC" stroke-opacity="0.8"/>
+  <rect x="0.5" y="0.5" width="879" height="103" rx="17.5" stroke="#D8E3EE"/>
 </svg>
