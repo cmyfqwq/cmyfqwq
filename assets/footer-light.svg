@@ -26,8 +26,8 @@
     <rect width="880" height="104" fill="url(#fbg)"/>
     <path d="M0 32 C190 62, 350 8, 550 38 C700 60, 790 24, 880 38 L880 104 L0 104 Z" fill="url(#fw1)"/>
     <path d="M0 54 C220 26, 420 76, 640 48 C760 32, 830 56, 880 48 L880 104 L0 104 Z" fill="url(#fw2)"/>
-    <text x="440" y="47" text-anchor="middle" class="sig1">🏳️‍⚧️  Trans Pride  ·  C₁₈H₂₄O₂  ·  @cmyfqwq  🏳️‍⚧️</text>
-    <text x="440" y="70" text-anchor="middle" class="sig2">Break it, read the bytes, rebuild it cleaner ✦ 愿每一行代码都温柔而锋利</text>
+    <text x="440" y="47" text-anchor="middle" class="sig1">🏳️‍⚧️  朝梦引帆  ·  @cmyfqwq  ·  she / her  🏳️‍⚧️</text>
+    <text x="440" y="70" text-anchor="middle" class="sig2">慢慢折腾，慢慢变成自己喜欢的样子 ✦</text>
     <!-- Bottom 3-stripe accent -->
     <rect x="0" y="95" width="880" height="3" fill="#5BCEFA"/>
     <rect x="0" y="98" width="880" height="3" fill="#F5A9B8"/>
