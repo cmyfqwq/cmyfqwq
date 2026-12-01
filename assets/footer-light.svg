@@ -1,0 +1,26 @@
+<svg width="860" height="84" viewBox="0 0 860 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="860" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7F7FE"/>
+      <stop offset="50%" stop-color="#FAF7FC"/>
+      <stop offset="100%" stop-color="#FDEAF0"/>
+    </linearGradient>
+    <linearGradient id="fwave" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#C8B6FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F5A9B8" stop-opacity="0.30"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="860" height="84" rx="16"/>
+    </clipPath>
+    <style>
+      .sig { font: 500 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #4A5568; letter-spacing: 0.4px; }
+    </style>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="860" height="84" fill="url(#fbg)"/>
+    <path d="M0 24 C190 52, 340 4, 530 28 C680 46, 780 18, 860 30 L860 84 L0 84 Z" fill="url(#fwave)"/>
+    <text x="430" y="50" text-anchor="middle" class="sig">✦  Break it, read the bytes, rebuild it cleaner  ·  @cmyfqwq  ✦</text>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="83" rx="15.5" stroke="#D9E2EC" stroke-opacity="0.8"/>
+</svg>

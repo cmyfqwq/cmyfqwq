@@ -1,0 +1,87 @@
+<svg width="860" height="220" viewBox="0 0 860 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7F7FE"/>
+      <stop offset="48%" stop-color="#FAF7FC"/>
+      <stop offset="100%" stop-color="#FDEAF0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5BCEFA"/>
+      <stop offset="50%" stop-color="#C8B6FF"/>
+      <stop offset="100%" stop-color="#F5A9B8"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#C8B6FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F5A9B8" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="860" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5A9B8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5BCEFA" stop-opacity="0.20"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 40) rotate(30) scale(240 160)">
+      <stop offset="0%" stop-color="#5BCEFA" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#5BCEFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(730 160) rotate(-25) scale(260 160)">
+      <stop offset="0%" stop-color="#F5A9B8" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#F5A9B8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect width="860" height="220" rx="18"/>
+    </clipPath>
+    <style>
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; fill: #1F2430; letter-spacing: 0.4px; }
+      .handle { font: 600 17px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #5E6A82; }
+      .sub { font: 500 14.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #465066; }
+      .pill-text { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #3E485C; }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .star1 { animation: pulse 3.2s ease-in-out infinite; }
+      .star2 { animation: pulse 4.1s ease-in-out 0.8s infinite; }
+      .star3 { animation: pulse 3.6s ease-in-out 1.4s infinite; }
+      .wave-float { animation: floatY 6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="860" height="220" fill="url(#bg)"/>
+    <rect width="860" height="220" fill="url(#glowL)"/>
+    <rect width="860" height="220" fill="url(#glowR)"/>
+    <rect x="0" y="0" width="860" height="4" fill="url(#accent)"/>
+
+    <!-- Subtle grid dots -->
+    <g fill="#7C8BA6" fill-opacity="0.14">
+      <circle cx="48" cy="40" r="1.5"/><circle cx="72" cy="40" r="1.5"/><circle cx="96" cy="40" r="1.5"/>
+      <circle cx="48" cy="64" r="1.5"/><circle cx="72" cy="64" r="1.5"/>
+      <circle cx="764" cy="40" r="1.5"/><circle cx="788" cy="40" r="1.5"/><circle cx="812" cy="40" r="1.5"/>
+      <circle cx="788" cy="64" r="1.5"/><circle cx="812" cy="64" r="1.5"/>
+    </g>
+
+    <!-- Soft sparkles -->
+    <path class="star1" d="M128 54 L131 62 L139 65 L131 68 L128 76 L125 68 L117 65 L125 62 Z" fill="#5BCEFA"/>
+    <path class="star2" d="M736 46 L739 54 L747 57 L739 60 L736 68 L733 60 L725 57 L733 54 Z" fill="#F5A9B8"/>
+    <path class="star3" d="M686 122 L688 127 L693 129 L688 131 L686 136 L684 131 L679 129 L684 127 Z" fill="#9D8DF1"/>
+
+    <!-- Layered gentle waves -->
+    <g class="wave-float">
+      <path d="M0 164 C160 132, 310 198, 490 166 C650 138, 760 178, 860 156 L860 220 L0 220 Z" fill="url(#wave1)"/>
+      <path d="M0 182 C200 206, 360 152, 560 184 C700 206, 790 174, 860 184 L860 220 L0 220 Z" fill="url(#wave2)"/>
+    </g>
+
+    <!-- Main center typography -->
+    <text x="430" y="92" text-anchor="middle" class="title">朝梦引帆</text>
+    <text x="430" y="121" text-anchor="middle" class="handle">@cmyfqwq  ·  she / her</text>
+    <text x="430" y="150" text-anchor="middle" class="sub">Android Internals · LSPosed · Kernel · ESP8266 &amp; HMI Reverse Engineering</text>
+
+    <!-- Accent pills -->
+    <g transform="translate(274, 168)">
+      <rect x="0" y="0" width="96" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#5BCEFA" stroke-opacity="0.55"/>
+      <text x="48" y="16" text-anchor="middle" class="pill-text">Android / RE</text>
+      <rect x="108" y="0" width="96" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#C8B6FF" stroke-opacity="0.65"/>
+      <text x="156" y="16" text-anchor="middle" class="pill-text">Embedded IoT</text>
+      <rect x="216" y="0" width="96" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#F5A9B8" stroke-opacity="0.65"/>
+      <text x="264" y="16" text-anchor="middle" class="pill-text">UTC+08:00</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="219" rx="17.5" stroke="#D9E2EC" stroke-opacity="0.8"/>
+</svg>
