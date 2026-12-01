@@ -57,13 +57,13 @@
 </div>
 
 <details>
-  <summary><b>🍬 展开看看日常在折腾什么（Android / 内核 / 硬件 / 逆向）</b></summary>
+  <summary><b>🍬 展开看看平时都在捣鼓些啥</b></summary>
   <br />
 
-- **Android 底层 & Hook**：写 LSPosed 模块修旧内核 WebView 缺失能力（Passkeys / WebAuthn）、折腾 KernelPatch / APatch、定位多用户分身与 ARM64 ABI 底层坑。
-- **嵌入式 & 协议逆向**：逆向 TJC / Nextion `.HMI` 二进制工程格式，用 Python 写出程序化解析与重打包工具链；用 ESP8266 + OLED + 串口屏做物理状态看板。
-- **开源协作**：在 [`kelai141/dsh-mobile-apk`](https://github.com/kelai141/dsh-mobile-apk) 持续打磨 Root 权限交互门禁、文件属主安全修复、双开路径重定位与移动端 UI。
-- **偏好风格**：配色喜欢蓝粉白（`#5BCEFA` · `#F5A9B8` · `#FFFFFF`），代码喜欢干净、有单测、真机实测说话。
+- **玩机 & 底层**：没事就折腾 LSPosed 模块、APatch / KernelPatch 内核，给旧版 WebView 补通行密钥，或者对着真机抓 log 修奇怪的系统坑。
+- **硬件 & 拆格式**：买过几块 ESP8266、OLED 和淘晶驰串口屏，懒得在官方上位机里一个个手点，就顺手把 `.HMI` 二进制格式拆开写了个 Python 工具链。
+- **顺手给开源项目补锅**：最近常驻 [`kelai141/dsh-mobile-apk`](https://github.com/kelai141/dsh-mobile-apk)，用着哪里别扭就自己提个 PR 修一下。
+- **一点碎碎念**：蓝粉白配色真的很好看；比起空想方案，更习惯直接插上手机跑一遍看结果。
 
 </details>
 
@@ -116,7 +116,7 @@
         <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin%20%2F%20TS-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
         <img alt="Role" src="https://img.shields.io/badge/Active-Contributor-F5A9B8?style=flat-square&labelColor=1E2433" />
       </p>
-      <p>参与 Android 本地运行壳研发：重写 Root 免责声明门禁弹窗（滚底 + 5s）、修复 arm64 <code>O_DIRECTORY</code> 与 socket 属主维护、多用户双开路径重定位与设置页改造。</p>
+      <p>平时自己也在用的 Android 本地运行壳，顺手帮忙修过 Root 权限弹窗、arm64 文件属主维护、双开多用户路径适配和不少移动端排版问题。</p>
       <sub><code>android</code> · <code>kotlin</code> · <code>termux</code> · <code>webview</code></sub>
     </td>
   </tr>
