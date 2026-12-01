@@ -1,6 +1,6 @@
-<svg width="430" height="248" viewBox="0 0 430 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="430" height="236" viewBox="0 0 430 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="cbg" x1="0" y1="0" x2="430" y2="248" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cbg" x1="0" y1="0" x2="430" y2="236" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F4FBFF"/>
       <stop offset="55%" stop-color="#FFFFFF"/>
       <stop offset="100%" stop-color="#FFF2F6"/>
@@ -9,25 +9,23 @@
       .bar-title { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748B; }
       .k { font: 700 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #2E8BC0; }
       .v { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; fill: #1E293B; }
-      .pink { font: 600 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #D15B7B; }
-      .cm { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
+      .pink { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; fill: #D15B7B; }
+      .cm { font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; fill: #94A3B8; }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="429" height="247" rx="16" fill="url(#cbg)" stroke="#D8E3EE"/>
+  <rect x="0.5" y="0.5" width="429" height="235" rx="16" fill="url(#cbg)" stroke="#D8E3EE"/>
   <path d="M1 16.5C1 7.94 7.94 1 16.5 1H413.5C422.06 1 429 7.94 429 16.5V36H1V16.5Z" fill="#EDF6FC" fill-opacity="0.72"/>
   <line x1="1" y1="36" x2="429" y2="36" stroke="#E2E8F0"/>
-  <!-- Trans-pride window dots -->
   <circle cx="20" cy="18.5" r="5.5" fill="#5BCEFA"/>
   <circle cx="38" cy="18.5" r="5.5" fill="#F5A9B8"/>
   <circle cx="56" cy="18.5" r="5.5" fill="#FFFFFF" stroke="#CBD5E1"/>
-  <text x="215" y="22.5" text-anchor="middle" class="bar-title">whoami.yml — cmyfqwq</text>
+  <text x="215" y="22.5" text-anchor="middle" class="bar-title">whoami.yml</text>
 
-  <text x="22" y="64" class="cm"># 🏳️‍⚧️ Trans Girl · Systems &amp; Embedded Tinkerer</text>
-  <text x="22" y="90"><tspan class="k">name:</tspan><tspan class="v">     朝梦引帆 (cmyfqwq)</tspan></text>
-  <text x="22" y="114"><tspan class="k">pronouns:</tspan><tspan class="pink"> she / her · 她 / 她的</tspan></text>
-  <text x="22" y="138"><tspan class="k">identity:</tspan><tspan class="v"> MtF · Trans Pride 🏳️‍⚧️</tspan></text>
-  <text x="22" y="162"><tspan class="k">fuel:</tspan><tspan class="v">     补佳乐 + 熬夜抓 log + 折腾新坑</tspan></text>
-  <text x="22" y="186"><tspan class="k">playing:</tspan><tspan class="v">  LSPosed / KernelPatch / ESP8266</tspan></text>
-  <text x="22" y="210"><tspan class="k">timezone:</tspan><tspan class="v"> Asia/Shanghai (UTC+08:00)</tspan></text>
-  <text x="22" y="232" class="cm">&gt; 遇到不顺手的东西就拆开看看，顺便修一下</text>
+  <text x="24" y="68"><tspan class="k">name:</tspan><tspan class="v">     朝梦引帆 (cmyfqwq)</tspan></text>
+  <text x="24" y="94"><tspan class="k">pronouns:</tspan><tspan class="pink"> 她 / 她的 (she/her)</tspan></text>
+  <text x="24" y="120"><tspan class="k">tag:</tspan><tspan class="v">      MtF · 小药娘 🏳️‍⚧️</tspan></text>
+  <text x="24" y="146"><tspan class="k">fuel:</tspan><tspan class="v">     补佳乐 + 熬夜抓 log</tspan></text>
+  <text x="24" y="172"><tspan class="k">playing:</tspan><tspan class="v">  LSPosed / APatch / ESP8266</tspan></text>
+  <text x="24" y="198"><tspan class="k">tz:</tspan><tspan class="v">       UTC+08:00</tspan></text>
+  <text x="24" y="221" class="cm"># 用着不顺手的东西，就拆开看看顺便改掉</text>
 </svg>

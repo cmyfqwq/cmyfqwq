@@ -1,54 +1,36 @@
-<svg width="430" height="248" viewBox="0 0 430 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="430" height="236" viewBox="0 0 430 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="cbg" x1="0" y1="0" x2="430" y2="248" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cbg" x1="0" y1="0" x2="430" y2="236" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#221726"/>
       <stop offset="55%" stop-color="#161B29"/>
       <stop offset="100%" stop-color="#131C2B"/>
     </linearGradient>
-    <linearGradient id="bar1" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5BCEFA"/>
-      <stop offset="100%" stop-color="#F5A9B8"/>
-    </linearGradient>
-    <linearGradient id="bar2" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F5A9B8"/>
-      <stop offset="100%" stop-color="#C8B6FF"/>
-    </linearGradient>
     <style>
       .bar-title { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
-      .lbl { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; fill: #E2E8F0; }
-      .pct { font: 700 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
+      .h { font: 700 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; fill: #E2E8F0; }
+      .d { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; fill: #94A3B8; }
     </style>
   </defs>
-  <rect x="0.5" y="0.5" width="429" height="247" rx="16" fill="url(#cbg)" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="429" height="235" rx="16" fill="url(#cbg)" stroke="#30363D"/>
   <path d="M1 16.5C1 7.94 7.94 1 16.5 1H413.5C422.06 1 429 7.94 429 16.5V36H1V16.5Z" fill="#231D30" fill-opacity="0.88"/>
   <line x1="1" y1="36" x2="429" y2="36" stroke="#2D3648"/>
   <circle cx="20" cy="18.5" r="5.5" fill="#F5A9B8"/>
   <circle cx="38" cy="18.5" r="5.5" fill="#FFFFFF"/>
   <circle cx="56" cy="18.5" r="5.5" fill="#5BCEFA"/>
-  <text x="215" y="22.5" text-anchor="middle" class="bar-title">focus.stats — 当前折腾领域</text>
+  <text x="215" y="22.5" text-anchor="middle" class="bar-title">now.md — 最近在搞</text>
 
-  <text x="22" y="64" class="lbl">Android 底层 / Root / KernelPatch</text>
-  <text x="408" y="64" text-anchor="end" class="pct">Kotlin · Shell</text>
-  <rect x="22" y="72" width="386" height="8" rx="4" fill="#242C3D"/>
-  <rect x="22" y="72" width="356" height="8" rx="4" fill="url(#bar1)"/>
+  <circle cx="28" cy="64" r="4" fill="#5BCEFA"/>
+  <text x="42" y="68" class="h">给 Android 老 WebView 和系统小坑补锅</text>
+  <text x="42" y="85" class="d">LSPosed · Passkeys · APatch / KernelPatch</text>
 
-  <text x="22" y="104" class="lbl">LSPosed / WebView / Hook &amp; WebAuthn</text>
-  <text x="408" y="104" text-anchor="end" class="pct">Java · Xposed</text>
-  <rect x="22" y="112" width="386" height="8" rx="4" fill="#242C3D"/>
-  <rect x="22" y="112" width="340" height="8" rx="4" fill="url(#bar2)"/>
+  <circle cx="28" cy="112" r="4" fill="#F5A9B8"/>
+  <text x="42" y="116" class="h">拿单片机和串口屏做顺手的小看板</text>
+  <text x="42" y="133" class="d">ESP8266 · OLED · 淘晶驰 .HMI 格式逆向</text>
 
-  <text x="22" y="144" class="lbl">二进制格式 &amp; TJC/Nextion .HMI 协议逆向</text>
-  <text x="408" y="144" text-anchor="end" class="pct">Python · RE</text>
-  <rect x="22" y="152" width="386" height="8" rx="4" fill="#242C3D"/>
-  <rect x="22" y="152" width="332" height="8" rx="4" fill="url(#bar1)"/>
+  <circle cx="28" cy="160" r="4" fill="#5BCEFA"/>
+  <text x="42" y="164" class="h">常驻 dsh-mobile-apk 修真机奇葩 bug</text>
+  <text x="42" y="181" class="d">Kotlin · Root 权限流 · 多用户分身 · 移动端 UI</text>
 
-  <text x="22" y="184" class="lbl">ESP8266 / OLED / 串口屏嵌入式硬件</text>
-  <text x="408" y="184" text-anchor="end" class="pct">C · Arduino</text>
-  <rect x="22" y="192" width="386" height="8" rx="4" fill="#242C3D"/>
-  <rect x="22" y="192" width="316" height="8" rx="4" fill="url(#bar2)"/>
-
-  <text x="22" y="224" class="lbl">WebUI 移动端适配 &amp; 开源协作</text>
-  <text x="408" y="224" text-anchor="end" class="pct">TS · React</text>
-  <rect x="22" y="232" width="386" height="8" rx="4" fill="#242C3D"/>
-  <rect x="22" y="232" width="296" height="8" rx="4" fill="url(#bar1)"/>
+  <circle cx="28" cy="206" r="4" fill="#F5A9B8"/>
+  <text x="42" y="210" class="h">其他时间就是吃糖、刷推、半夜改代码</text>
 </svg>
