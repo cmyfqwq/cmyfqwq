@@ -1,0 +1,16 @@
+<svg width="282" height="32" viewBox="0 0 282 32" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="flag" x2="0" y2="1">
+ <stop offset="20%" stop-color="#5bcefa"/><stop offset="20%" stop-color="#f5a9b8"/>
+ <stop offset="40%" stop-color="#f5a9b8"/><stop offset="40%" stop-color="#fff"/>
+ <stop offset="60%" stop-color="#fff"/><stop offset="60%" stop-color="#f5a9b8"/>
+ <stop offset="80%" stop-color="#f5a9b8"/><stop offset="80%" stop-color="#5bcefa"/>
+</linearGradient></defs>
+<g fill="#5a4c72" style="font-family:Segoe UI,Arial,sans-serif;font-weight:600;font-size:14px">
+  <rect x="1" y="1" width="74" height="30" rx="15" fill="#ffeaf4"/>
+  <rect x="12" y="9" width="20" height="14" rx="3.5" fill="url(#flag)"/>
+  <text x="37" y="21">MtF</text>
+  <rect x="82" y="1" width="87" height="30" rx="15" fill="#f2ecff"/>
+  <text x="125" y="21" text-anchor="middle">she / her</text>
+  <rect x="176" y="1" width="105" height="30" rx="15" fill="#e1f5ff"/>
+  <text x="228" y="21" text-anchor="middle">X  @cmyfqwq</text>
+</g></svg>

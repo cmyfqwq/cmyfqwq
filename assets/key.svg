@@ -1,0 +1,26 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="87" viewBox="0 0 400 87">
+<title>WebAuthn for WebView · 给 Via 启用通行密钥</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="47" cy="42" r="32" fill="#ffd8ad" opacity="0.41"/>
+  <g fill="none" stroke="#554c72" stroke-width="3.3" transform="translate(13 9) scale(.69)">
+    <path fill="#fff" d="M36 39Q22 34 14 19Q5 9 4 20Q3 28 10 33Q-1 33 9 43Q1 49 17 53L34 51Z"/>
+    <path fill="#fff" d="M64 39Q78 34 87 19Q96 9 96 20Q98 29 91 33Q102 33 92 43Q99 49 84 53L68 51Z"/>
+    <g transform="rotate(31 51 45)">
+      <path d="M45 44V82Q45 90 51 90H66V82H58V76H65V68H57V44Z" fill="#ffdb85"/>
+      <path d="M51 48V81" stroke="#fff8cc" stroke-width="3"/>
+      <path d="M51 56Q14 35 27 16Q35 6 51 15Q66 5 75 16Q89 35 51 56Z" fill="#ffda82"/>
+      <path d="M51 44Q30 31 36 23Q42 17 51 24Q60 17 66 23Q73 31 51 44Z" fill="#ffaaca" stroke-width="2.4"/>
+      <path d="M41 26L43 25M61 26L59 25" stroke="#fff" stroke-width="3.2"/>
+    </g>
+    <path fill="#fff6b8" stroke-width="2" d="M76 55Q77 64 84 65Q77 66 76 75Q74 66 68 65Q74 63 76 55Z"/>
+  </g>
+  <path fill="#ffd8ad" d="M10 24Q11 15 16 15Q10 14 10 6Q9 15 4 15Q9 16 10 24M81 60Q81 67 87 68Q81 69 81 76Q80 69 75 68Q80 67 81 60"/>
+  <g font-family="-apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="99" y="35.5" font-size="19" font-weight="bold" fill="#413c63">WebAuthn for WebView</text>
+    <text x="99" y="61.5" font-size="15.7" fill="#686180">给 Via 启用通行密钥</text>
+  </g>
+  <path d="M99 81H371" stroke="#ffd8ad" opacity="0.86" stroke-width="2" stroke-dasharray="1 6"/>
+  <path d="M365 34L377 22M367 22H377V32" fill="none" stroke="#686180" opacity=".7" stroke-width="2"/>
+</g>
+</svg>

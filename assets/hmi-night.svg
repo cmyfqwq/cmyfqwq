@@ -1,0 +1,29 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="87" viewBox="0 0 400 87">
+<title>tjc-hmi-toolkit · 批量编辑串口屏控件</title>
+<g stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="47" cy="42" r="32" fill="#acdff9" opacity="0.23"/>
+  <g fill="none" stroke="#554c72" stroke-width="3.3" transform="translate(13 9) scale(.69)">
+    <path d="M24 14H81Q88 14 88 22V69Q88 77 80 77H21Q13 77 13 69V23Q13 14 24 14Z" fill="#95d4f5"/>
+    <rect x="10" y="11" width="75" height="62" rx="9" fill="#fffaff"/>
+    <path fill="#9bdeff" d="M10 27V20Q10 11 20 11H75Q85 11 85 20V27Z"/>
+    <path d="M19 19H20M28 19H29M37 19H38" stroke-width="4.5"/>
+    <path d="M67 18H76" stroke="#fff" stroke-width="3.6"/>
+    <rect x="19" y="36" width="26" height="27" rx="5" fill="#ffcfdb" stroke-width="2.1"/>
+    <path d="M25 46Q26 40 32 45Q39 40 40 46Q40 50 32 56Q25 51 25 46" stroke="none" fill="#f189b1"/>
+    <path d="M53 38H74M53 47H66M53 56H61" stroke="#8abdda" stroke-width="4"/>
+    <g transform="rotate(-35 75 64)">
+      <rect x="71" y="46" width="9" height="43" rx="4" fill="#f7afd7"/>
+      <path d="M76 29L82 39L94 42L85 50L87 62L76 56L64 62L66 50L57 42L70 39Z" fill="#ffdf90"/>
+      <path stroke="#fff" d="M69 45L73 44L75 40"/>
+    </g>
+  </g>
+  <path fill="#acdff9" d="M10 24Q11 15 16 15Q10 14 10 6Q9 15 4 15Q9 16 10 24M81 60Q81 67 87 68Q81 69 81 76Q80 69 75 68Q80 67 81 60"/>
+  <g font-family="-apple-system, Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="99" y="35.5" font-size="19" font-weight="bold" fill="#f3eeff">tjc-hmi-toolkit</text>
+    <text x="99" y="61.5" font-size="15.7" fill="#c1c1dd">批量编辑串口屏控件</text>
+  </g>
+  <path d="M99 81H371" stroke="#acdff9" opacity="0.45" stroke-width="2" stroke-dasharray="1 6"/>
+  <path d="M365 34L377 22M367 22H377V32" fill="none" stroke="#c1c1dd" opacity=".7" stroke-width="2"/>
+</g>
+</svg>
